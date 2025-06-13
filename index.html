@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portofolio Siti Aisah</title>
+  <style>
+    :root {
+      --primary: #a78bfa;
+      --text: #2d2d2d;
+      --light-bg: #f9f9fb;
+      --card-bg: #ffffff;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: var(--light-bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: var(--card-bg);
+      border-bottom: 1px solid #e0e0e0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .navbar {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 1rem 16px;
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+    }
+
+    .navbar a {
+      color: var(--text);
+      font-weight: 600;
+      text-decoration: none;
+      position: relative;
+      padding-bottom: 4px;
+    }
+
+    .navbar a::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0%;
+      height: 2px;
+      background-color: var(--primary);
+      transition: 0.3s ease;
+    }
+
+    .navbar a:hover::after {
+      width: 100%;
+    }
+
+    main {
+      max-width: 960px;
+      margin: 32px auto;
+      padding: 0 16px;
+    }
+
+    section {
+      background: var(--card-bg);
+      padding: 32px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      margin-bottom: 32px;
+    }
+
+    h1,
+    h2 {
+      color: var(--text);
+      margin-top: 0;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      margin-top: 2rem;
+      margin-bottom: 1rem;
+      border-bottom: 2px solid var(--primary);
+      padding-bottom: 4px;
+      display: inline-block;
+    }
+
+    p {
+      font-size: 1rem;
+      color: #555;
+    }
+
+    .profile-image {
+      width: 250px;
+      height: 250px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--primary);
+      display: block;
+      margin-bottom: 16px;
+    }
+
+    /* Skills Section */
+    .skills-container {
+      display: flex;
+      gap: 32px;
+      margin-top: 16px;
+    }
+
+    .skills-column {
+      flex: 1;
+    }
+
+    .skills-column ul {
+      padding-left: 20px;
+    }
+
+    .skills-column li {
+      margin-bottom: 8px;
+      position: relative;
+      padding-left: 20px;
+    }
+
+    .skills-column li::before {
+      content: "•";
+      color: var(--primary);
+      font-weight: bold;
+      display: inline-block;
+      width: 1em;
+      margin-left: -1em;
+    }
+
+    /* FLEX layout for home section */
+    #home {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    /* Wrap text content */
+    #home .text-content {
+      display: flex;
+      flex-direction: column;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 24px;
+    }
+
+    .project-image {
+      width: 100%;
+      max-width: 300px;
+      height: auto;
+      margin-top: 8px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .project-image:hover {
+      transform: scale(1.03);
+    }
+
+    .contact-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    .contact-list a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    .contact-list a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 640px) {
+      section {
+        padding: 20px;
+      }
+
+      .navbar {
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .project-image {
+        width: 100%;
+      }
+
+      /* Stack image and text vertically on small screens */
+      #home {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+
+      #home .profile-image {
+        margin-bottom: 16px;
+      }
+
+      .skills-container {
+        flex-direction: column;
+        gap: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <nav class="navbar">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home">
+      <img src="images/profile.jpg" alt="Foto profil Siti Aisah" class="profile-image" />
+      <div class="text-content">
+        <h1>Hello, Saya Siti Aisah!</h1>
+        <p>Selamat datang di halaman portofolio saya.</p>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>Tentang Saya</h2>
+      <p>
+        Saya adalah seorang pengembang yang bersemangat mengenai teknologi dan pengembangan web.
+        Saya telah mengerjakan beberapa proyek yang melibatkan pembangunan aplikasi web modern
+        yang responsif dan ramah pengguna.
+      </p>
+
+      <h2>Pengalaman Projek</h2>
+      <ul>
+        <li>
+          <strong>Pembuatan Website Perpustakaan </strong> - menggunakan VueJS
+          <br />
+          <img src="images/perpus-vue.png" alt="Proyek Vue" class="project-image" />
+        </li>
+        <li>
+          <strong>Pembuatan Perpustakaan Mobile Statis</strong> - menggunakan Flutter
+          <br />
+          <img src="images/perpus-flutter.png" alt="Proyek Flutter" class="project-image" />
+        </li>
+        <li>
+          <strong>Website Apotek</strong> - dengan Fitur CRUD, menggunakan Laravel
+          <br />
+          <img src="images/apotek.jpg" alt="Proyek Apotek" class="project-image" />
+        </li>
+        <li>
+          <strong>Sertifikat Unity Essentials</strong>
+          <br />
+          <img src="images/sertif.jpg" alt="Sertifikat" class="project-image" />
+        </li>
+        <li><strong>Pembuatan Website Inventaris</strong> - menggunakan Vue JS</li>
+        <li><strong>Website Pengaduan Masyarakat</strong> - dengan Fitur CRUD, menggunakan Laravel</li>
+        <li><strong>Website Perpustakaan</strong> - dengan Fitur CRUD, menggunakan Laravel</li>
+        <li><strong>Sistem Harga BBM & Rental Motor</strong> - menggunakan PHP OOP</li>
+        <li><strong>Website Portofolio</strong> - menggunakan HTML & CSS</li>
+      </ul>
+    
+      <h2>Keahlian</h2>
+      <div class="skills-container">
+        <div class="skills-column">
+          <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript (Vue)</li>
+            <li>PHP (Laravel)</li>
+            <li>Python (Dasar)</li>
+          </ul>
+        </div>
+        <div class="skills-column">
+          <ul>
+            <li>Komunikasi</li>
+            <li>Bekerja Sama</li>
+            <li>Bertanggung Jawab</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2>Pengalaman Organisasi</h2>
+      <ul>
+        <li><strong>OSIS</strong> – Anggota aktif saat SMP, terlibat dalam berbagai kegiatan sekolah dan kepanitiaan acara.</li>
+        <li><strong>Pramuka</strong> – Aktif sejak SMP dan dilanjutkan di SMK, mengikuti berbagai kegiatan kepramukaan dan latihan rutin.</li>
+      </ul>
+
+    </section>
+
+    <section id="contact">
+      <h2>Kontak</h2>
+      <ul class="contact-list">
+        <li>
+          GitHub:
+          <a href="https://github.com/SitiAisah26" target="_blank">github.com/SitiAisah26</a>
+        </li>
+        <li>Phone: <a href="tel:+6287785655783">+62 877-8565-5783</a></li>
+        <li>Email: <a href="mailto:sitiaisaahhh26@gmail.com">sitiaisaahhh26@gmail.com</a></li>
+        <li>
+          LinkedIn:
+          <a href="https://linkedin.com/in/siti-aisahh" target="_blank">linkedin.com/in/siti-aisahh</a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+</body>
+
+</html>
